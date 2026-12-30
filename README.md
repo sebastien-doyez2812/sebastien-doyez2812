@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Sébastien — AI, Computer Vision & Robotics Engineer
 
-I'm a passionate **AI, computer vision, and robotics developer** 🤖, and a French graduate engineer now working in Montréal.  
+I'm a passionate **AI, computer vision, and robotics developer** 🤖, and a French graduate engineer in Canada.  
 I love building **real-world intelligent systems** — from ML pipelines and embedded perception to robotic automation.
 
 ---
